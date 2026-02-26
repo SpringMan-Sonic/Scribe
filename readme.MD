@@ -6,9 +6,9 @@ A production-ready full-stack blog platform built with NestJS, Next.js 15, Postg
 
 ## Live Links
 
-- Frontend: https://your-frontend-url.vercel.app
-- Backend API: https://your-backend-url.railway.app
-- GitHub: https://github.com/your-username/your-repo
+- Frontend: https://scribe-delta-three.vercel.app/
+- Backend API: https://scribe-4sc2.onrender.com
+
 
 ---
 
